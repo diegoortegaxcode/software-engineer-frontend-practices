@@ -1,0 +1,58 @@
+[
+    {
+        "id": 1,
+        "name": "Laptop Gamer Pro",
+        "price": 1200,
+        "category": "Electronics",
+        "image": "https://placehold.co/400"
+    },
+    {
+        "id": 2,
+        "name": "Smartphone X",
+        "price": 800,
+        "category": "Electronics",
+        "image": "https://placehold.co/400"
+    },
+    {
+        "id": 3,
+        "name": "Auriculares Noise Cancelling",
+        "price": 250,
+        "category": "Electronics",
+        "image": "https://placehold.co/400"
+    },
+    {
+        "id": 4,
+        "name": "Camiseta Básica",
+        "price": 20,
+        "category": "Clothing",
+        "image": "https://placehold.co/400"
+    },
+    {
+        "id": 5,
+        "name": "Jeans Clásicos",
+        "price": 50,
+        "category": "Clothing",
+        "image": "https://placehold.co/400"
+    },
+    {
+        "id": 6,
+        "name": "Zapatillas Running",
+        "price": 100,
+        "category": "Clothing",
+        "image": "https://placehold.co/400"
+    },
+    {
+        "id": 7,
+        "name": "Mesa de Escritorio",
+        "price": 150,
+        "category": "Furniture",
+        "image": "https://placehold.co/400"
+    },
+    {
+        "id": 8,
+        "name": "Silla Ergonómica",
+        "price": 300,
+        "category": "Furniture",
+        "image": "https://placehold.co/400"
+    }
+]

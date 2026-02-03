@@ -1,0 +1,74 @@
+[
+    {
+        "id": "15",
+        "name": "Lima",
+        "provinces": [
+            {
+                "id": "1501",
+                "name": "Lima",
+                "districts": [
+                    {
+                        "id": "150101",
+                        "name": "Lima"
+                    },
+                    {
+                        "id": "150102",
+                        "name": "Ancón"
+                    },
+                    {
+                        "id": "150103",
+                        "name": "Ate"
+                    }
+                ]
+            },
+            {
+                "id": "1502",
+                "name": "Barranca",
+                "districts": [
+                    {
+                        "id": "150201",
+                        "name": "Barranca"
+                    },
+                    {
+                        "id": "150202",
+                        "name": "Paramonga"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": "04",
+        "name": "Arequipa",
+        "provinces": [
+            {
+                "id": "0401",
+                "name": "Arequipa",
+                "districts": [
+                    {
+                        "id": "040101",
+                        "name": "Arequipa"
+                    },
+                    {
+                        "id": "040102",
+                        "name": "Cayma"
+                    }
+                ]
+            },
+            {
+                "id": "0402",
+                "name": "Camaná",
+                "districts": [
+                    {
+                        "id": "040201",
+                        "name": "Camaná"
+                    },
+                    {
+                        "id": "040202",
+                        "name": "José María Quimper"
+                    }
+                ]
+            }
+        ]
+    }
+]
